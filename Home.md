@@ -8,14 +8,9 @@ Here is what You can do with optmus:
 `<div class="optmus">`
  `<div class="optmus-container">`
    `<div class="optmus-panel">`
-      your code here
-		
-		  		`</div>`
+      ` your code here </div>`
 		  		`<div class="optmus-panel">`
-		  			`<div class="optmus-image" style="width: 50%;">`
-		  				`other code here`
-		  		`	</div>`
-		  		`</div>`
+		  			` your second code ...  </div>`
 	`</div>`
 
 `</div> `
@@ -24,3 +19,5 @@ Here is what You can do with optmus:
 `  			<div class="optmus-image" style="width: 80%">`
 		  				`<img src="path">`
 		  			`</div>`
+
+see any exemple here: https://erman.herokuapp.com
