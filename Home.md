@@ -6,7 +6,7 @@ Here is what You can do with optmus:
 
 # Create Panel's(Pages) with optmus
 `<div class="optmus">`
-`		  	<div class="optmus-container">`
+		  	<div class="optmus-container">
 		  		<div class="optmus-panel">
 
 		  			<h1>one</h1>
