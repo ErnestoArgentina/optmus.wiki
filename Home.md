@@ -6,20 +6,21 @@ Here is what You can do with optmus:
 
 # Create Panel's(Pages) with optmus
 `<div class="optmus">`
-		  	<div class="optmus-container">
-		  		<div class="optmus-panel">
+ `<div class="optmus-container">`
+   `<div class="optmus-panel">`
+      your code here
+		
+		  		`</div>`
+		  		`<div class="optmus-panel">`
+		  			`<div class="optmus-image" style="width: 50%;">`
+		  				`other code here`
+		  		`	</div>`
+		  		`</div>`
+	`</div>`
 
-		  			<h1>one</h1>
-		  			<div class="optmus-image" style="width: 80%">
-		  				<img src="../images/manha.jpg">
-		  			</div>
-		  		</div>
-		  		<div class="optmus-panel">
-		  			<h1>2</h1>
-		  			<div class="optmus-image" style="width: 50%;">
-		  				<img src="../images/catembe.jpg">
-		  			</div>
-		  		</div>
-	</div>
+`</div> `
 
-</div>
+# Animate image with optmus
+`  			<div class="optmus-image" style="width: 80%">`
+		  				`<img src="path">`
+		  			`</div>`
