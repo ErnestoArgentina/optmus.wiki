@@ -5,9 +5,10 @@ Here is what You can do with optmus:
  2. Animate a image
 
 # Create Panel's(Pages) with optmus
-`<div class="optmus">
-		  	<div class="optmus-container">
+`<div class="optmus">`
+`		  	<div class="optmus-container">`
 		  		<div class="optmus-panel">
+
 		  			<h1>one</h1>
 		  			<div class="optmus-image" style="width: 80%">
 		  				<img src="../images/manha.jpg">
@@ -21,4 +22,4 @@ Here is what You can do with optmus:
 		  		</div>
 	</div>
 
-</div>`
+</div>
