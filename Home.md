@@ -38,9 +38,8 @@ Here is what You can do with optmus:
 
 
 # Animate image with optmus
-```html			<div class="optmus-image" style="width: 80%">
-		  				<img src="path">
-		  			</div>
+```html
+<div class="optmus-image" style="width: 80%">	  				<img src="path">	  			</div>
 
 ```
 
