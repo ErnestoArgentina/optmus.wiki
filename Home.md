@@ -8,24 +8,24 @@ Here is what You can do with optmus:
 
 
 ```html
-<div class="optmus" > <br>
-	<div class="optmus-container">  <br>
-		<div class="optmus-panel">  <br>
-			panel 1  <br>
-		</div>  <br>
-		 <div class="optmus-panel">  <br>
-			panel 2  <br>
-		</div>  <br>
-		 <div class="optmus-panel">  <br>
-			panel 3  <br>
-		</div>  <br>
-		 <div class="optmus-panel">  <br>
-			panel 4  <br>
-		</div>  <br>
-		 <div class="optmus-panel">  <br>
-			panel ....7  <br>
-		</div>  <br>
-	</div>  <br>
+<div class="optmus" >
+	<div class="optmus-container"> 
+		<div class="optmus-panel">  
+			panel 1  
+		</div>  
+		 <div class="optmus-panel">  
+			panel 2  
+		</div>  
+		 <div class="optmus-panel">  
+			panel 3  
+		</div>  
+		 <div class="optmus-panel">  
+			panel 4  
+		</div>  
+		 <div class="optmus-panel">  
+			panel ....7  
+		</div>  
+	</div>  
 </div>
 ```
 
@@ -39,7 +39,11 @@ Here is what You can do with optmus:
 
 # Animate image with optmus
 ```html
-<div class="optmus-image" style="width: 80%">	  				<img src="path">	  			</div>
+<div class="optmus-image" style="width: 80%">
+	  				 
+    <img src="path">
+
+</div>
 
 ```
 
