@@ -38,6 +38,7 @@ Here is what You can do with optmus:
 
 
 # Animate image with optmus
+##### NB: You must define a width
 ```html
 <div class="optmus-image" style="width: 80%">
 	  				 
